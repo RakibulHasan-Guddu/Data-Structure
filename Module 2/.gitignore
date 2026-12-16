@@ -1,9 +1,5 @@
+.cph/
 *.exe
-*.o
-*.out
-.vscode/
 input.txt
 output.txt
 tempCodeRunnerFile.cpp
-.cph/
-testcases/
