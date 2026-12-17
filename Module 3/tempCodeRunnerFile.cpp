@@ -1,1 +1,1 @@
-	Sum += temp->val;
+ cout<<flag;
