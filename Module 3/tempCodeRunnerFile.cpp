@@ -1,0 +1,1 @@
+	Sum += temp->val;
