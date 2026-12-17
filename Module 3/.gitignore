@@ -1,0 +1,5 @@
+*.exe
+output.txt
+error.txt
+input.txt
+.cph/
