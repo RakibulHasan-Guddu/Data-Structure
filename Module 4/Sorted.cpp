@@ -13,7 +13,7 @@ for (int i = 0; i <t; i++)
    {
    cin>>v[i];
    }
-   sort(v,v+n);
+   
      for (int i = 0; i <n; i++)
    {
  
