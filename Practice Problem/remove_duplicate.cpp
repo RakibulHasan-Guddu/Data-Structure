@@ -12,14 +12,10 @@ int main() {
         sort(v.begin(),v.end());
 
   
-    for (int i = 0; i <n; i++)
-    {
-      
-       if(v[i]==v[i+1]){
-     continue;
-       }
-       cout<<v[i]<<" ";
-    }
- 
+  auto last= unique(v.begin(),v.end());
+  v.erase(last,v.end());
+  for(auto x:v){
+    cout<<x<<" ";
+  }
     return 0;
 }
