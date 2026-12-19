@@ -67,3 +67,41 @@
 
              // Third way
 
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    cin>>n;
+    vector<int> v(n);
+    for (int i = 0; i <n; i++)
+    {
+      cin>>v[i];
+    }
+    
+    int frq[100000]={0};
+    for (int i = 0; i <n; i++)
+    {
+        int val=v[i];
+        frq[val]++;
+    }
+    int flag=0;
+    for (int i = 0; i <n; i++)
+    {
+        // cout<<i<<"="<<frq[i]<<" ";
+        // if(frq[i]==v[i]){
+        //   flag=1;
+        // }
+if(frq[i]>='2'-'0')
+       flag=1;
+       break;
+    }
+  
+    if(flag==1){
+        cout<<"Duplicate Found";
+    }
+    else{
+        cout<<"Duplicate Not Found";
+    }
+    return 0;
+}
