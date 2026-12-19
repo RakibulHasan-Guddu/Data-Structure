@@ -17,20 +17,26 @@
 //     return 0;
 // }
 
-#include <bits/stdc++.h>
-using namespace std;
 
-int main() {
-    int n;
-    cin>>n;
-    int ary[n];
-    for (int i = 0; i <n; i++)
-    {
-       cin>>ary[i];
-    }
-    vector<int> v(ary+1,ary+n-1);
-    for(auto x:v){
-        cout<<x<<" ";
-    }
-    return 0;
-}
+//array access to use vector
+
+
+// #include <bits/stdc++.h>
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cin>>n;
+//     int ary[n];
+//     for (int i = 0; i <n; i++)
+//     {
+//        cin>>ary[i];
+//     }
+//     vector<int> v(ary+1,ary+n-1);
+//     for(auto x:v){
+//         cout<<x<<" ";
+//     }
+//     return 0;
+// }
+
+

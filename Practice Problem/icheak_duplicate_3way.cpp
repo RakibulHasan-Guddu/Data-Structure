@@ -1,0 +1,32 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    cin>>n;
+    vector<int> v(n);
+    for (int i = 0; i <n; i++)
+    {
+        cin>>v[i];
+    }
+    int flag=0;
+    for (int i = 0; i <n-1; i++)
+    {
+       for (int j = i+1; j <n; j++)
+       {
+       if(v[i]==v[j]){
+         flag=1;
+       }
+       }
+       
+    }
+                     // time complexity O(N^2)
+    if(flag==1){
+        cout<<"duplicate found";
+    }
+    else{
+        cout<<"duplicate not found";
+    }
+    
+    return 0;
+}
