@@ -55,6 +55,21 @@ Node(int val){
 }
 };
 
+void insert_head(Node* &head, int val){
+
+    Node* newnode= new Node(val);
+    newnode->next=head;
+    head=newnode;
+
+}
+void prints(Node* head){
+  Node* temp= head;
+    while (temp!=NULL)
+    {
+       cout<<temp->val<<endl;
+       temp=temp->next;
+    }
+}
 int main() {
     Node* head = new Node(100);
     Node* a = new Node(200);
@@ -63,12 +78,9 @@ int main() {
     head->next=a;
     a->next=b;
 
-    Node* temp= head;
-    while (temp!=NULL)
-    {
-       cout<<temp->val<<endl;
-       temp=temp->next;
-    }
     
+    insert_head(head,50);
+    insert_head(head,10);
+      prints(head);
     return 0;
 }
