@@ -80,7 +80,7 @@ int main() {
 
     
     insert_head(head,50);
-    insert_head(head,10);
+  
       prints(head);
     return 0;
 }
