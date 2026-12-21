@@ -31,7 +31,7 @@ int main() {
     int count=0;
 while (temp!=NULL)
 {
-  
+    // cout<<temp->val<<endl;
   temp=temp->next;
   count++;
 }
