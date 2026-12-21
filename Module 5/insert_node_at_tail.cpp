@@ -62,6 +62,10 @@ Node(int val){
 
 void insert_tail(Node* &head, int val){
      Node* newnode=new Node(val);
+     if(head==NULL){
+        head=newnode;
+        return;
+     }
      Node* tmp=head;
      while (tmp->next!=NULL)
      {
