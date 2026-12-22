@@ -86,6 +86,12 @@ Node(int val){
     }
     
  }
+
+ void delete_head(Node* &head){
+   Node* deletenode=head;
+   head=head->next;
+   delete deletenode;
+ }
 int main() {
     Node* head=NULL;
     Node* tail= NULL;
@@ -98,6 +104,7 @@ int main() {
        }
        insert_tail(head,tail,val);
     }
+    delete_head(head);
     print(head);
     return 0;
 }
