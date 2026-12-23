@@ -28,6 +28,7 @@ void head_delete(Node* &head, Node* tail){
     delete deletenode;
     if(head==NULL){
         tail=NULL;
+        return;
     }
 head->prev=NULL;
 }
