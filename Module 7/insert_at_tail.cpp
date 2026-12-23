@@ -34,6 +34,8 @@ newnode->prev=tail;
 tail=newnode;
 }
 int main() {
+    // Node* head=NULL;
+    // Node* tail=NULL;
     Node* head= new Node(10);
     Node* a= new Node(20);
     Node* tail= new Node(30);

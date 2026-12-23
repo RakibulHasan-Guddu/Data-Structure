@@ -21,8 +21,12 @@ void prinnt(Node* head){
     }
     
 }
-void insert_head(Node* &head, int val){
+void insert_head(Node* &head,Node* &tail, int val){
     Node* newnode = new Node(val);
+    if(head==NULL){
+        head=newnode;
+        tail=newnode;
+    }
     newnode->next=head;
     head->prev=newnode;
     head=newnode;
@@ -38,7 +42,7 @@ int main() {
     tail->prev=a;
 
   
-    insert_head(head,100);
+    insert_head(head,tail,100);
       prinnt(head);
     return 0;
 }
