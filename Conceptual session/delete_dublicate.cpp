@@ -31,7 +31,7 @@ void print(Node* &head){
 int main() {
       Node* head =NULL;
     Node* tail =NULL;
-    
+    int frq[100]={0};
     while (1)
     {
        int val;
@@ -40,7 +40,11 @@ int main() {
         break;
       
        }
-         insert_tail(head,tail,val);
+       if(frq[val]==0){
+        frq[val]++;
+insert_tail(head,tail,val);
+       }
+         
     }
    print(head);
     return 0;
