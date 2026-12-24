@@ -38,7 +38,7 @@ int main() {
     
     Node* head =NULL;
     Node* tail =NULL;
-
+       int freq[101]={0};
     while (1)
     {
        int val;
@@ -50,6 +50,30 @@ int main() {
          insert_tail(head,tail,val);
     }
     
-   print(head);
+    Node* temp=head;
+    int count=0;
+    while (temp!=NULL)
+    {
+       int value=temp->val;
+       freq[value]++;
+       count++;
+       temp=temp->next;
+    }
+    
+
+   int flag=0;
+   for(int i=0;i<100;i++){
+   if(freq[i]>=2){
+    flag=1;
+    break;
+   }
+   }
+
+   if(flag==1){
+    cout<<"duplicate";
+   }
+   else{
+    cout<<"No duplicate";
+   }
     return 0;
 }
